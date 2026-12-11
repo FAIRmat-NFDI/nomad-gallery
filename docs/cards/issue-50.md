@@ -22,7 +22,7 @@ keywords:
   - "Energy density"
 entry_name: "Battery Database: Literature-mined Battery Properties with Searchable Visualization"
 nomad_resource_links:
-  - "https://nomad-lab.eu/prod/v1/oasis/gui/search/batterydb"
+  - "https://nomad-lab.eu/playground/apps/batterydb"
 repository_references:
   - "https://github.com/FAIRmat-NFDI/nomad-battery-database"
 funding_references:
