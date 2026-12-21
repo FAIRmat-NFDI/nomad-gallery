@@ -24,4 +24,6 @@ repository_references:
   - "https://github.com/FAIRmat-NFDI/nomad-crystallm"
 funding_references:
   - "EPSRC - Project EP/Y014405/1"
+media_urls:
+  - "https://youtu.be/VL8xEqWg2p8"
 ---

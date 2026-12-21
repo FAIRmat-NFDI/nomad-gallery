@@ -34,4 +34,6 @@ repository_references:
 funding_references:
   - "Deutsche Forschungsgemeinschaft (DFG) - Project 390900948"
   - "Deutsche Forschungsgemeinschaft (DFG) - Project 460197019"
+media_urls:
+  - "https://youtu.be/L2E0CuwKTo4"
 ---

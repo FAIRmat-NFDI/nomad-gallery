@@ -31,14 +31,15 @@ keywords:
 nomad_resource_links:
   - "https://nomad.nanolab.dtu.dk/nomad-oasis/gui/search/combinatorial-samples"
 publication_references:
-  - "https://doi.org/10.26434/chemrxiv.15000115/v2"
+  - "https://doi.org/10.1039/d6fd00019c"
 repository_references:
   - "https://github.com/DTU-Nanolab-materials-discovery/nomad-dtu-nanolab-plugin"
   - "https://github.com/DTU-Nanolab-materials-discovery/nomad-oasis-image"
+  - "https://dtu-nanolab-materials-discovery.github.io/nomad-dtu-nanolab-plugin/"
 funding_references:
   - "VILLUM FONDEN - Research Grant 42140"
-  - "European Union (ERC) - IDOL, Grant 101040153"
+  - "European Research Council (ERC) - IDOL, Grant 101040153"
   - "Deutsche Forschungsgemeinschaft (DFG) - Project 460197019"
 media_urls:
-  - "https://dtu-nanolab-materials-discovery.github.io/nomad-dtu-nanolab-plugin/"
+  - "https://youtu.be/wL5y6CItGU4"
 ---
